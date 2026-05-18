@@ -1,0 +1,265 @@
+{
+  "main": {
+    "id": "c59590e16ceba088",
+    "type": "split",
+    "children": [
+      {
+        "id": "4210001e0647969f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "3f226a1be5475a26",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/05/Notas clase 05.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Notas clase 05"
+            }
+          },
+          {
+            "id": "9c4a0fb8ee656b88",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_PLANTILLAS/plantilla medidas corporales.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "plantilla medidas corporales"
+            }
+          },
+          {
+            "id": "688e7ab15416c668",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "08_SALUD_Y_HABITOS/plantilla medidas corporales.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "plantilla medidas corporales"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "95031478b93a0fa4",
+    "type": "split",
+    "children": [
+      {
+        "id": "0347e5ba8bd16d2e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6d2337f9f16520e0",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "5d61539e51bd486a",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": " ",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "cd5cbc702afc6524",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "7594a18ec8e14b09",
+    "type": "split",
+    "children": [
+      {
+        "id": "e6d9f164d6832ca3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f5559e9c87f3c46b",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Sin título.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Sin título"
+            }
+          },
+          {
+            "id": "3635a32d076dde5e",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Sin título.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Sin título"
+            }
+          },
+          {
+            "id": "dc9acba96e602efe",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "c4f2906fb2a65e9e",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "5a909d77c3ec5e0a",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Sin título.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Sin título"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "omnisearch:Omnisearch": false
+    }
+  },
+  "active": "688e7ab15416c668",
+  "lastOpenFiles": [
+    "README.md",
+    "00_PLANTILLAS/plantilla medidas corporales.md",
+    "08_SALUD_Y_HABITOS/plantilla medidas corporales.md",
+    "00_PLANTILLAS/plantilla de productividad.md",
+    "00_PLANTILLAS/plantilla de objetivos.md",
+    "08_SALUD_Y_HABITOS",
+    "00_PLANTILLAS/plantilla de entrenamiento.md",
+    "10_OBJETIVOS",
+    "09_PRODUCTIVIDAD",
+    "00_PLANTILLAS/plantilla proyectos.md",
+    "00_PLANTILLAS/plantilla diario.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/05/Notas clase 05.md",
+    "99_ARCHIVO",
+    "07_PROYECTOS",
+    "06_DIARIO",
+    "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/04/Notas clase 04.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/03/Notas clase 03.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/04/captura de ocmandos - bash monogDB.png",
+    "05_INGLES/01_CURSOS/B1/Comparatives Adjectives.md",
+    "05_INGLES/01_CURSOS/B1/00_TEMPLATE.md",
+    "05_INGLES/01_CURSOS/B1/Reflexive Pronoun.md",
+    "05_INGLES/01_CURSOS/B1/REFLEXIVES PRONOUS USES.png",
+    "Pasted image 20260515004205.png",
+    "05_INGLES/03_PHRASES/00_TEMPLATE.md",
+    "05_INGLES/01_CURSOS/B1/Possessive Adjectives vs Pronouns.md",
+    "05_INGLES/07_INMERSION/00_TEMPLATE.md",
+    "05_INGLES/06_SHADOWING/00_TEMPLATE.md",
+    "05_INGLES/05_RECURSOS/00_TEMPLATES.md",
+    "05_INGLES/04_GRAMATICA/00_TEMPLATE.md",
+    "05_INGLES/02_VOCABULARIO/00_TEMPLATE.md",
+    "05_INGLES/00_DASHBOARD/DASHBOARD.md",
+    "05_INGLES/01_CURSOS/B1",
+    "05_INGLES/01_CURSOS/A2",
+    "05_INGLES/07_INMERSION",
+    "05_INGLES/03_PHRASES",
+    "Ciclo de DevOps.png",
+    "01_MAESTRIA_UNIR_DEVOPS/CLoud COmputing, DevOps and DevOps Culture/Clases/06/notas clase 06.md",
+    "01_MAESTRIA_UNIR_DEVOPS/CLoud COmputing, DevOps and DevOps Culture/Clases/05/notas clase 05.md",
+    "01_MAESTRIA_UNIR_DEVOPS/CLoud COmputing, DevOps and DevOps Culture/Clases/05/HIPERVISOR TIPO 2.png",
+    "01_MAESTRIA_UNIR_DEVOPS/CLoud COmputing, DevOps and DevOps Culture/Clases/05/HIPERVISOR TIPO 1.png",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/05/notas clase 05.md",
+    "notas clase 05 2.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas de automatización de despliegues/Clases/05/Pasted image 20260513011536.png",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/05/Pasted image 20260511140707.png",
+    "Pasted image 20260511143701.png",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/05/Pasted image 20260511143818.png"
+  ]
+}

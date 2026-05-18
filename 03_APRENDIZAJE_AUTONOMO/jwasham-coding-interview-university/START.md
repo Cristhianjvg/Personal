@@ -1,0 +1,1 @@
+This is a guideline about a career in computer science, and the first step is the book _Write Great Code_.
