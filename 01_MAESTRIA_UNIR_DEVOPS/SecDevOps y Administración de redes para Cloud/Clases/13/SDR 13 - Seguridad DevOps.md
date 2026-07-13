@@ -1,0 +1,59 @@
+# 🎓 Redes y seguridad en Kubernetes
+
+
+---
+
+## 🧠 Notas en tiempo real
+
+En esta clase
+
+## 🔹 Seguridad DevOps
+
+| concept                                     | desarroll                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
+| ------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Seguridad DevOps                            | automatizar la protección desde escribir codigo hasta producción                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+|                                             | indentificar elemento vulnerables cadena integración y despliegue continuo<br>conocere tecnica para ptoregere elementos                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| seguridad en un pipelne DevOps              | pasos decrear codigo hasta funcionalidad en rpoduccion                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| paso 1                                      | desarrollo funcionalidad<br>envia codigo repositorio                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| paso 2                                      | pruebas automaticas<br>preubas implica creación entorno aplicación completo                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| paso 3                                      | peer-review miembros quipo desarrollo<br>si se aprueba incorpora rama principal                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| paso 4                                      | rama principal -> aplicación a desplegar <br>procesos adecuados -> generación instaladores, binarios, etc<br>se genera un contendor                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
+| git flow                                    | estructura ramas:<br>principales: <br>- **master/main:** rama de producción.<br>- **horfixes**: rama debajo de master para poder correguir errores rapidso (hay que tenerlo con cuidado).<br>- **reease branches**: se pone todo lo que va a salir de develop uno o varios cambios de develop, se saca una versión nueva que va a salir - culaquier actualización hay que enviar a develop para cambiar y volver a subirlo otra vez.<br>- **develop:** potencialmente elegible a pasar a master - producción.<br>- **features branches:** ramas donde se va realizando funcionalidades arreglo de bugs etc - cada cierto tiempo traer lo de develop. |
+| paso 5                                      | envio aplicaicón a repositoio despliegue<br>varia funcion tipo aplicacion se va a desplegar                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| paso 6                                      | utilización ultima verison imagen desliegue entornos producción                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| pruebas de aplicación                       | empezamo paso 2:<br>                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| pruebas de aplicación::podemos encontrar    | pruebas unitarias:<br>preubas internas dentro d euna funcionalidad<br>objetivo comprobar correcto funcioanmiento<br>pruebas integración:<br>inclusion componente funcionales <br>atenciónfuncinalidad nuevas dependiencia funcionalidad <br>pruebas implcar creación enorno nuevo desmantela al finalizar prueba                                                                                                                                                                                                                                                                                                                                     |
+| pruebas de aplicación::vulnerabilidades web | OWASP top ten<br>top vulnerabilidades web INCIBE                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
+| pruebas de aplicación::autenticación        | contrasñea cifrada <br>protocolos identidad  -> single Sign-On: se confia tercera parte identificar al usuario<br>frameworks -> selenium, taiko, etc<br>comprobar si un recuros es accesible sin autenticación                                                                                                                                                                                                                                                                                                                                                                                                                                       |
+| pruebas de aplicación::dependencias         | fijar estaticamente verisones librerias utilizadas<br>vulnerabilidades seguridad librerias no actualicen aplicación producciń<br>sistema actualización dependencias<br>buena praxis desarrollo libreri                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+
+
+
+---
+
+## 🔹 Conclusiones
+
+La p
+
+---
+
+## ⭐ Puntos importantes
+
+- N
+
+---
+
+## ❓ Dudas
+
+- ¿C
+
+---
+
+## 🔗 Conexiones (muy importante)
+
+* 
+
+---
+
+## 🧾 Resumen rápido
+

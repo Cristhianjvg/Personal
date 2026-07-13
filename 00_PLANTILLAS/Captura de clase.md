@@ -12,6 +12,13 @@
 |            |                   |
 |            |                   |
 
+
+---
+
+## 🔹 Conclusiones
+
+
+
 ---
 
 ## ⭐ Puntos importantes

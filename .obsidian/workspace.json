@@ -4,53 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "4210001e0647969f",
+        "id": "d02eee67c2beda8b",
         "type": "tabs",
         "children": [
           {
-            "id": "3f226a1be5475a26",
+            "id": "676824b037359d88",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/05/Notas clase 05.md",
+                "file": "01_MAESTRIA_UNIR_DEVOPS/Cloud Computing, DevOps and DevOps Culture/Clases/01/CDC-01 · DevOps.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Notas clase 05"
-            }
-          },
-          {
-            "id": "9c4a0fb8ee656b88",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00_PLANTILLAS/plantilla medidas corporales.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "plantilla medidas corporales"
-            }
-          },
-          {
-            "id": "688e7ab15416c668",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "08_SALUD_Y_HABITOS/plantilla medidas corporales.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "plantilla medidas corporales"
+              "title": "CDC-01 · DevOps"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -107,7 +78,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 300,
+    "collapsed": true
   },
   "right": {
     "id": "7594a18ec8e14b09",
@@ -193,6 +165,16 @@
               "icon": "lucide-list",
               "title": "Esquema de Sin título"
             }
+          },
+          {
+            "id": "6ac6d7dbaf279985",
+            "type": "leaf",
+            "state": {
+              "type": "calendar",
+              "state": {},
+              "icon": "calendar-with-checkmark",
+              "title": "Calendar"
+            }
           }
         ]
       }
@@ -203,6 +185,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "remotely-save:Remotely Save": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -213,53 +196,54 @@
       "omnisearch:Omnisearch": false
     }
   },
-  "active": "688e7ab15416c668",
+  "active": "676824b037359d88",
   "lastOpenFiles": [
-    "README.md",
-    "00_PLANTILLAS/plantilla medidas corporales.md",
-    "08_SALUD_Y_HABITOS/plantilla medidas corporales.md",
-    "00_PLANTILLAS/plantilla de productividad.md",
-    "00_PLANTILLAS/plantilla de objetivos.md",
-    "08_SALUD_Y_HABITOS",
-    "00_PLANTILLAS/plantilla de entrenamiento.md",
-    "10_OBJETIVOS",
-    "09_PRODUCTIVIDAD",
-    "00_PLANTILLAS/plantilla proyectos.md",
-    "00_PLANTILLAS/plantilla diario.md",
-    "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/05/Notas clase 05.md",
-    "99_ARCHIVO",
-    "07_PROYECTOS",
-    "06_DIARIO",
-    "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/04/Notas clase 04.md",
-    "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/03/Notas clase 03.md",
-    "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/04/captura de ocmandos - bash monogDB.png",
-    "05_INGLES/01_CURSOS/B1/Comparatives Adjectives.md",
-    "05_INGLES/01_CURSOS/B1/00_TEMPLATE.md",
-    "05_INGLES/01_CURSOS/B1/Reflexive Pronoun.md",
-    "05_INGLES/01_CURSOS/B1/REFLEXIVES PRONOUS USES.png",
-    "Pasted image 20260515004205.png",
-    "05_INGLES/03_PHRASES/00_TEMPLATE.md",
-    "05_INGLES/01_CURSOS/B1/Possessive Adjectives vs Pronouns.md",
-    "05_INGLES/07_INMERSION/00_TEMPLATE.md",
-    "05_INGLES/06_SHADOWING/00_TEMPLATE.md",
-    "05_INGLES/05_RECURSOS/00_TEMPLATES.md",
-    "05_INGLES/04_GRAMATICA/00_TEMPLATE.md",
-    "05_INGLES/02_VOCABULARIO/00_TEMPLATE.md",
-    "05_INGLES/00_DASHBOARD/DASHBOARD.md",
-    "05_INGLES/01_CURSOS/B1",
-    "05_INGLES/01_CURSOS/A2",
-    "05_INGLES/07_INMERSION",
-    "05_INGLES/03_PHRASES",
-    "Ciclo de DevOps.png",
-    "01_MAESTRIA_UNIR_DEVOPS/CLoud COmputing, DevOps and DevOps Culture/Clases/06/notas clase 06.md",
-    "01_MAESTRIA_UNIR_DEVOPS/CLoud COmputing, DevOps and DevOps Culture/Clases/05/notas clase 05.md",
-    "01_MAESTRIA_UNIR_DEVOPS/CLoud COmputing, DevOps and DevOps Culture/Clases/05/HIPERVISOR TIPO 2.png",
-    "01_MAESTRIA_UNIR_DEVOPS/CLoud COmputing, DevOps and DevOps Culture/Clases/05/HIPERVISOR TIPO 1.png",
-    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/05/notas clase 05.md",
-    "notas clase 05 2.md",
-    "01_MAESTRIA_UNIR_DEVOPS/Herramientas de automatización de despliegues/Clases/05/Pasted image 20260513011536.png",
-    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/05/Pasted image 20260511140707.png",
-    "Pasted image 20260511143701.png",
-    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/05/Pasted image 20260511143818.png"
+    "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/13/ASC-13 · Repaso — Estructura del examen.md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/13/SDR 13 - Seguridad DevOps.md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/12/SDR 12 - Redes y seguridad en Kubernetes.md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/13",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/12/PODs.png",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/12/Ejemplo seguridad y redes Kubernetes.png",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/12/Administracion de redes y seguridad en kubernetes.png",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/11/Notas adminitración redes ne cloud.md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/10/SDR 10 - Administración de redes en cloud.md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/12",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/11",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/09/SDR-09 · Firewalls y VPN — aplicación en AWS.md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/10",
+    "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/02/ASC-03 · Administración de servidores Linux.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/01/ASC-02 · Administración de Sistemas de la Cloud — Introducción.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Administración de Sistemas de la cloud/Clases/00/ASC-01 · Administración de Sistemas de la Cloud — Índice de la asignatura.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas DevOps/Clases/06/notas tema 5.md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/08/SDR-08 · Firewalls y VPN.md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/07/SDR-07 · Firewalls y VPN.md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/06/SDR-06 · Capa de aplicación.md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/05/SDR-05 · Capa de transporte.md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/04/SDR-04 · Fundamentos de redes 2.md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/03/SDR-03 · Fundamentos de redes 1.md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/02/SDR-02 · Seguridad en DevOps (DevSecOps).md",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/01/SDR-01 · Introducción de SecDevOps.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas de automatización de despliegues/Clases/15/HAD-15 · Examen — Estructura y ejemplos.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas de automatización de despliegues/Clases/14/HAD-14 · Práctica — Variables de Ansible (tema 9).md",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas de automatización de despliegues/Clases/13/HAD-13 · Variables de Ansible.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas de automatización de despliegues/Clases/12/HAD-12 · Tema 08 - Roles de Ansible.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas de automatización de despliegues/Clases/11/HAD-11 · Roles de Ansible — apuntes de clase.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas de automatización de despliegues/Clases/10/HAD-10 · Práctica — Ansible con 3 nodos.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas de automatización de despliegues/Clases/09/HAD-09 · Laboratorio — Instalación completa de WordPress con Ansible.md",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas de automatización de despliegues/Clases/08/HAD-08 · Ansible - Inventario.md",
+    "01_MAESTRIA_UNIR_DEVOPS/00_MOC Maestría DevOps.md.tmp.23825.554f8a30bd2a",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/09/notas tema 5 parte 3.md.tmp.23825.6b5babfa95f6",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/08/notas tema 5 parte 2.md.tmp.23825.b19af6b10af0",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/06/notas tema 4.md.tmp.23825.90abc5fd4080",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/06/notas tema 4.md.tmp.23825.0b9c8a4b0d12",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/05/notas de clase 4.md.tmp.23825.00ad525916e6",
+    "01_MAESTRIA_UNIR_DEVOPS/SecDevOps y Administración de redes para Cloud/Clases/07/Screened Subnet.png",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas DevOps/Clases/14/Enlace interes 2 IMPORTANTE.png",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas DevOps/Clases/14/Enlaces interes.png",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas DevOps/Clases/13/Resumen tema 10.png",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas DevOps/Clases/13/Ejemplo Trazeo o rastreo distribuido.png",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas DevOps/Clases/13/Arquitectura APM, kibana.png",
+    "01_MAESTRIA_UNIR_DEVOPS/Herramientas DevOps/Clases/10 - 11/Resumen tema 7.png",
+    "Untitled.canvas"
   ]
 }
